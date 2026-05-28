@@ -26,10 +26,14 @@ export interface VaultStore {
 
 export interface PluginSettings {
   debounceMs: number
+  debug: boolean
+  locale: string
 }
 
 export const DEFAULT_SETTINGS: PluginSettings = {
   debounceMs: 2000,
+  debug: false,
+  locale: '',
 }
 
 export const CURRENT_VERSION = 1

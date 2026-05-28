@@ -1,0 +1,11 @@
+
+
+.ts-gutter-timestamp {
+	opacity: 0.4;
+}
+
+.ts-gutter-timestamp::after {
+	content: "❤";
+	margin-left: 5px;
+	display: inline-block;
+}
