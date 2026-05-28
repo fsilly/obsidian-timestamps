@@ -10,7 +10,8 @@ node_modules
 
 # Don't include the compiled main.js file in the repo.
 # They should be uploaded to GitHub releases instead.
-main.js
+# I will anyway because its an obsidian plugin, and because I believe its easier and I hope I am right but I am probablt wrong.
+# main.js
 
 # Exclude sourcemaps
 *.map
