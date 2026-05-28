@@ -1,0 +1,22 @@
+.cm-timestamp-gutter {
+  width: min-content;
+  min-width: 4.5ch;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.cm-timestamp-gutter .cm-gutterElement {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 6px;
+}
+
+.cm-timestamp-marker {
+  font-size: 0.75em;
+  color: var(--text-muted);
+  font-family: var(--font-monospace);
+  white-space: pre;
+  opacity: 0.65;
+  pointer-events: none;
+}
